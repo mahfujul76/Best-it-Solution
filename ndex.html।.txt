@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BEST IT SOLUTION - CCTV, PABX, Access Control, Networking and CCTV Repairing Services in Bangladesh.">
+  <title>BEST IT SOLUTION | CCTV & IT Services</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a class="logo" href="#">🛡 BEST IT SOLUTION</a>
+  <button class="menu" onclick="toggleMenu()">☰</button>
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="tag">YOUR TRUSTED IT PARTNER IN BANGLADESH</span>
+    <h1>Smart Security.<br><span>Smart Solutions.</span></h1>
+    <p>Professional CCTV Camera, PABX, Access Control,
+    Networking and IT Support Services.</p>
+    <a class="btn" href="#contact">Contact Us</a>
+    <a class="btn outline" href="#services">Our Services</a>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <h2>About BEST IT SOLUTION</h2>
+  <p>BEST IT SOLUTION provides professional security
+  and IT solutions in Bangladesh. We offer CCTV
+  installation, PABX systems, access control,
+  networking, maintenance and repair services.</p>
+</section>
+
+<section id="services" class="section services">
+  <h2>Our Services</h2>
+  <p>Complete Security & IT Solutions</p>
+
+  <div class="grid">
+    <article class="service">
+      <h3>📹 CCTV Camera</h3>
+      <p>IP Camera, HD Camera, DVR, NVR and
+      professional CCTV installation.</p>
+    </article>
+    <article class="service">
+      <h3>☎ PABX System</h3>
+      <p>Office telephone systems, intercom
+      installation and configuration.</p>
+    </article>
+    <article class="service">
+      <h3>🔐 Access Control</h3>
+      <p>Fingerprint, RFID, biometric and
+      door access control systems.</p>
+    </article>
+    <article class="service">
+      <h3>🌐 Networking</h3>
+      <p>LAN, WiFi, Router, Switch and
+      structured cabling solutions.</p>
+    </article>
+    <article class="service">
+      <h3>🔧 CCTV Repairing</h3>
+      <p>CCTV camera, DVR, NVR troubleshooting
+      and repairing services.</p>
+    </article>
+    <article class="service">
+      <h3>🛠 Maintenance</h3>
+      <p>Regular maintenance, technical support
+      and security system upgrades.</p>
+    </article>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Need CCTV or IT Support?</h2>
+  <p>Contact BEST IT SOLUTION today.</p>
+  <a class="btn" href="https://wa.me/8801924350136">
+    WhatsApp Us
+  </a>
+</section>
+
+<section id="contact" class="section">
+  <h2>Contact Us</h2>
+  <p><strong>Company:</strong> BEST IT SOLUTION</p>
+  <p><strong>Phone:</strong> 01924 350136</p>
+  <p><strong>Location:</strong> Bangladesh</p>
+  <p><strong>Services:</strong> CCTV, PABX, Access Control,
+  Networking & Repairing</p>
+  <a class="btn" href="tel:+8801924350136">Call Now</a>
+  <a class="btn" href="https://wa.me/8801924350136">
+    WhatsApp
+  </a>
+</section>
+
+<footer>
+  <p>© <span id="year"></span> BEST IT SOLUTION.
+  All Rights Reserved.</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/8801924350136"
+   target="_blank" aria-label="Chat on WhatsApp">WhatsApp</a>
+
+<script src="script.js"></script>
+</body>
+</html>
