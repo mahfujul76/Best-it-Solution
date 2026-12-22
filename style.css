@@ -39,3 +39,5 @@ footer{background:#061526;color:#93a8ba;padding:25px 10%;display:flex;align-item
 .product-placeholder{aspect-ratio:1/1;background:linear-gradient(145deg,#0b2743,#174d72);display:grid;place-items:center;color:#70dff4;font-size:76px;font-weight:800}
 @media(max-width:950px){.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.product-grid{grid-template-columns:1fr}.product-info{padding:18px}}
+
+.product-card>img{display:block;width:100%;aspect-ratio:1/1;object-fit:contain;background:#f7f9fb;padding:12px}
