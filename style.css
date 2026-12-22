@@ -26,3 +26,16 @@ footer{background:#061526;color:#93a8ba;padding:25px 10%;display:flex;align-item
 @media(max-width:850px){.site-header{padding:0 6%}.hero-inner{padding:75px 7%;grid-template-columns:1fr  .8fr}.hero-art{transform:scale(.85)}.section{padding:75px 7%}.service-grid{grid-template-columns:repeat(2,1fr)}.contact-band{padding:45px 7%}.contact-section{gap:35px}}
 @media(max-width:620px){.site-header{height:70px}.menu-toggle{display:block}.site-nav{display:none;position:absolute;top:70px;left:0;right:0;background:#071a2f;padding:20px 7% 25px;flex-direction:column;align-items:stretch;gap:17px;border-top:1px solid #ffffff18}.site-nav.open{display:flex}.site-nav .nav-cta{text-align:center}.hero-inner{display:block;min-height:auto;padding:75px 7% 45px}.hero h1{font-size:57px}.hero-copy>p{font-size:14px}.hero-art{height:280px;margin-top:10px;transform:scale(.82)}.floating-chip{right:2%}.hero-bottom{padding:15px 7%;gap:10px;flex-wrap:wrap;font-size:7px;letter-spacing:1px}.intro-grid,.contact-section{grid-template-columns:1fr;gap:22px}.section{padding:65px 7%}.section-heading{display:block}.section-heading>p{margin-top:15px}.service-grid{grid-template-columns:1fr}.service-card{min-height:220px}.service-card p{min-height:0}.contact-band{display:block;padding:45px 7%}.contact-band .button{margin-top:22px}footer{padding:22px 7%;flex-wrap:wrap}footer span{order:3;width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+/* CCTV product gallery */
+.products-section{background:#fff}
+.product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.product-card{background:#fff;border:1px solid #e1e9f0;border-radius:8px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 8px 24px #102d4610}
+.product-card>img{width:100%;aspect-ratio:1/1;object-fit:contain;background:#f7f9fb;padding:12px}
+.product-info{padding:20px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
+.product-brand{font-size:9px;letter-spacing:2px;color:#1680d9;font-weight:800}
+.product-info h3{font-size:17px;line-height:1.35;margin:8px 0}
+.product-info p{font-size:12px;color:#718194;line-height:1.7;margin-bottom:18px}
+.product-contact{font-size:11px;font-weight:700;color:#087dce;margin-top:auto}
+.product-placeholder{aspect-ratio:1/1;background:linear-gradient(145deg,#0b2743,#174d72);display:grid;place-items:center;color:#70dff4;font-size:76px;font-weight:800}
+@media(max-width:950px){.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.product-grid{grid-template-columns:1fr}.product-info{padding:18px}}
